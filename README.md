@@ -14,11 +14,10 @@ Skannern finns som fristående filer:
 
 Ingen Python-, Java- eller Go-installation behövs för att köra filerna.
 
-> **Utvecklarläge:** källkoden innehåller ännu inte släppta säkerhetsfixar
-> (bland annat ingen HTTP-nedgradering med egna headers/cookies och inget
-> proxy-baserat kringgående av privata mål). Binärerna i `release/` är byggda
-> före dessa fixar. Bygg om och publicera en ny version innan du distribuerar
-> dem.
+> Binärerna i `release/` är byggda från aktuell källkod och innehåller
+> skyddet mot HTTP-nedgradering med egna headers/cookies samt
+> proxy-baserat kringgående av privata mål. Kör `./verify-release.sh` efter
+> nedladdning för att kontrollera version, storlek och SHA-256.
 
 Mer dokumentation: [lokal API](docs/API.md) · [Windows-felsökning](docs/WINDOWS_TROUBLESHOOTING.md) · [code signing](docs/CODE_SIGNING.md) · [supply chain](docs/SUPPLY_CHAIN.md) · [ändringslogg](CHANGELOG.md) · [säkerhetspolicy](SECURITY.md) · [utveckling](CONTRIBUTING.md) · [MIT-licens](LICENSE) · [tredjepartsnotiser](THIRD_PARTY_NOTICES).
 
