@@ -1,3 +1,5 @@
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
+
 # PHP2Shell Checker
 
 **Project facts (2026-11-25):** version **1.5.0** · Go 1.27 with embedded web UI · `go test`, `go test -race`, `go vet`, `verify-release.sh` · MIT licensed.
